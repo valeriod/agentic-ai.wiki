@@ -18,4 +18,4 @@ Create a plan called 2026-11-17-inventory-app-plan.md
 ```
 The results are [here - opencode](https://github.com/valeriod/inventory_opencode) and [here - claude](https://github.com/valeriod/inventory_claude)
 
-My first take is that while ClaudeCode delivered a more polished and feature-rich app I can easily add the same features by prompting OpenCode
+My first take is that while ClaudeCode delivered a more polished and feature-rich app but I can easily add the same features by prompting OpenCode
