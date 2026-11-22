@@ -16,6 +16,6 @@ We envision a record with a SKU field as the primary key, a quantity on hand fie
 
 Create a plan called 2026-11-17-inventory-app-plan.md
 ```
-The results are [here](https://github.com/valeriod/inventory_opencode) and [here](https://github.com/valeriod/inventory_claude)
+The results are [here - opencode](https://github.com/valeriod/inventory_opencode) and [here - claude](https://github.com/valeriod/inventory_claude)
 
 My first take is that while ClaudeCode delivered a more polished and feature-rich app I can easily add the same features by prompting OpenCode
